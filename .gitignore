@@ -1,0 +1,51 @@
+# ============================================
+# SIH 2026 (SegFault) — Oil Spill Attribution
+# ============================================
+
+# ── Secrets & Environment ────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ── ALL data (too large for Git) ─────────────
+data/
+
+# ── Model checkpoints ───────────────────────
+models/
+
+# ── Pipeline outputs ────────────────────────
+outputs/
+
+# ── IDE / Editor ─────────────────────────────
+.idea/
+.junie/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Node / Frontend ─────────────────────────
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+*.log
+bun.lockb
+
+# ── OS files ─────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Notebooks checkpoints ───────────────────
+.ipynb_checkpoints/
