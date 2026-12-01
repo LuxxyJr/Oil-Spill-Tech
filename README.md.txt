@@ -32,6 +32,7 @@ GitHub Pages Demo
 - The frontend demo is deployed from `main` by `.github/workflows/deploy-pages.yml`.
 - After the first successful workflow run, it is available at https://luxxyjr.github.io/Oil-Spill-Tech/.
 - This is a static frontend demo only. The FastAPI backend is not hosted by GitHub Pages, so backend-backed detection, attribution, and Sentinel search features require a separately deployed API.
+- Preloaded incidents are demonstration scenarios, not verified operational reports.
 
 API Credentials
 - Copy .env.example to .env.

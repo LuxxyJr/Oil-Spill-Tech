@@ -18,7 +18,7 @@ build/
 *.whl
 
 # ── ALL data (too large for Git) ─────────────
-data/
+/data/
 
 # ── Model checkpoints ───────────────────────
 models/
